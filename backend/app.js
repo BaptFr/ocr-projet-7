@@ -28,7 +28,7 @@ app.use('/images', express.static(path.join(__dirname, 'images')));
 //Front
 app.use(express.static(path.join(__dirname, '../frontend/build')));
 // Route par défaut pour  le fichier HTML principal
-app.get('*', (req, res) => {
+app.get('/{*splat}', (req, res) => {
     res.sendFile(path.join(__dirname, '../frontend/build', 'index.html'));
 });
 
