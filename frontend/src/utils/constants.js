@@ -1,4 +1,4 @@
-const API_URL = 'https://mon-vieux-grimoire-xggk.onrender.com/';
+const API_URL = 'https://bapt-monvieugrimoire.onrender.com';
 export const API_ROUTES = {
   SIGN_UP: `${API_URL}/api/auth/signup`,
   SIGN_IN: `${API_URL}/api/auth/login`,
